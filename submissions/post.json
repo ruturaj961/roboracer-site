@@ -1,0 +1,130 @@
+{
+  "format": "roboracer-post/1",
+  "created": "2026-12-16T19:05:58.843Z",
+  "post": {
+    "slug": "a-semester-of-robo-racing-drifting",
+    "label": "Guest post",
+    "title": "A semester of Robo-racing & Drifting",
+    "date": "2026-12-16",
+    "date_display": "Dec 16, 2026",
+    "author": {
+      "name": "Ruturaj Desai, Ziming Luo, Jingyi Li, Vatsal Singhal",
+      "url": "https://github.com/ruturaj961",
+      "role": "Master's at UPenn",
+      "affiliation": "Team 9 - University of Pennsylvania"
+    },
+    "cover": {
+      "src": "/media/news/news-a-semester-of-robo-racing-drifting-cover.webp",
+      "width": 642,
+      "height": 754,
+      "alt": "After Final Race of the semester",
+      "caption": "Left to Right: Jingyi Li, Ruturaj Desai & Ziming Luo; MIA: Vatsal Singhal"
+    },
+    "body": "posts/a-semester-of-robo-racing-drifting.md",
+    "facts": [
+      {
+        "label": "Final Race Code- Team 9",
+        "value": "https://github.com/RoboRacer-Class/ese-6150-final-race-group-9",
+        "href": "https://github.com/RoboRacer-Class/ese-6150-final-race-group-9"
+      },
+      {
+        "label": "Final Project- Team 9",
+        "value": "https://github.com/RoboRacer-Class/ese-6150-final-project-group-9",
+        "href": "https://github.com/RoboRacer-Class/ese-6150-final-project-group-9"
+      }
+    ],
+    "credit": null,
+    "media": {
+      "/media/news/news-a-semester-of-robo-racing-drifting-1.webp": {
+        "kind": "image",
+        "width": 759,
+        "height": 1174,
+        "wrap": "right",
+        "span": 0.42
+      },
+      "youtube:MfcTmxymdr0": {
+        "kind": "youtube",
+        "video_id": "MfcTmxymdr0",
+        "url": "https://www.youtube.com/watch?v=MfcTmxymdr0",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/MfcTmxymdr0/maxresdefault.jpg"
+      },
+      "/media/news/news-a-semester-of-robo-racing-drifting-2.webp": {
+        "kind": "image",
+        "width": 916,
+        "height": 226
+      },
+      "/media/news/news-a-semester-of-robo-racing-drifting-3.webp": {
+        "kind": "image",
+        "width": 460,
+        "height": 337,
+        "wrap": "right",
+        "span": 0.54
+      },
+      "/media/news/news-a-semester-of-robo-racing-drifting-4.webp": {
+        "kind": "image",
+        "width": 1014,
+        "height": 202
+      },
+      "youtube:5hjaDoyj2-U": {
+        "kind": "youtube",
+        "video_id": "5hjaDoyj2-U",
+        "url": "https://www.youtube.com/watch?v=5hjaDoyj2-U",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/5hjaDoyj2-U/maxresdefault.jpg"
+      },
+      "youtube:YpGtqPf0Sdw": {
+        "kind": "youtube",
+        "video_id": "YpGtqPf0Sdw",
+        "url": "https://www.youtube.com/watch?v=YpGtqPf0Sdw",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/YpGtqPf0Sdw/maxresdefault.jpg"
+      }
+    }
+  },
+  "excerpt": "Another riveting racing season at Robo-racer for Fall 2026. With a strong performance throughout the semester in the races and an interesting final project with Controlled Drifting via...",
+  "files": [
+    {
+      "name": "news-a-semester-of-robo-racing-drifting-cover.webp",
+      "bytes": 121800,
+      "width": 642,
+      "height": 754,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-a-semester-of-robo-racing-drifting-1.webp",
+      "bytes": 128216,
+      "width": 759,
+      "height": 1174,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-a-semester-of-robo-racing-drifting-2.webp",
+      "bytes": 17980,
+      "width": 916,
+      "height": 226,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-a-semester-of-robo-racing-drifting-3.webp",
+      "bytes": 13508,
+      "width": 460,
+      "height": 337,
+      "type": "image/webp"
+    },
+    {
+      "name": "news-a-semester-of-robo-racing-drifting-4.webp",
+      "bytes": 14120,
+      "width": 1014,
+      "height": 202,
+      "type": "image/webp"
+    }
+  ],
+  "consent": {
+    "rights": true,
+    "at": "2026-12-16T19:05:58.843Z"
+  }
+}
